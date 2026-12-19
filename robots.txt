@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nonemisocomcom-creator.github.io/japan-nature-trips/sitemap.xml
